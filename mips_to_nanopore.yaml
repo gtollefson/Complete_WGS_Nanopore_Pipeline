@@ -1,0 +1,13 @@
+fastq_dir: /nfs/jbailey5/baileyweb/gtollefs/k13_hap/demuxing/081325_output_duplex_demux/fastq
+output_dir: /nfs/jbailey5/baileyweb/gtollefs/k13_hap/alignment/output_alignment_081325
+project_resources: /nfs/jbailey5/baileyweb/gtollefs/mips_to_nanopore_gt/bams_to_vcf/resources # neevas rwandas samples are DR23KE. I prepared targets.vcf.gz for DR23KE and put in resources folder. Original 9.41 pipeline used DR23K targets.vcf.gz
+genome_directory: /nfs/jbailey5/baileyweb/bailey_share/resources/MIP_species_resources/pf/Pf_3D7/genomes
+clair3_sif_path: /nfs/jbailey5/baileyweb/gtollefs/toolshed/clair3/clair3_latest_GT_07_17_25.sif
+src_path: /nfs/jbailey5/baileyweb/gtollefs/mips_to_nanopore_gt/nano_mamp_pipes/src # directory for storing all .py scripts called from any of the smks in the pipeline.
+amplicon_targets: /nfs/jbailey5/baileyweb/gtollefs/k13_hap/ordered_3kb_k13_hap_amplicons.multiplex00.bed  # Required if either bam_filtering or coverage_analysis is enabled
+#sample_metadata: /nfs/jbailey5/baileyweb/gtollefs/k13_hap/alignment/sample_metadata.csv
+
+# Optional pipeline features
+enable_bam_filtering: false
+enable_coverage_analysis: false
+

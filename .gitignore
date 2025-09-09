@@ -1,0 +1,19 @@
+# Snakemake files
+.snakemake/
+tmp_/
+
+# Output directories (uncomment if you want to ignore outputs)
+# mapping/
+# coverage_analysis/
+# variant_calling/
+
+# Log files
+*.log
+
+# Backup files
+*~
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
